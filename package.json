@@ -1,0 +1,14 @@
+{
+  "name": "metin2-shardstats-web",
+  "version": "1.0.0",
+  "description": "Lightweight Metin2 Private Server Web Panel powered by ShardStats",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
